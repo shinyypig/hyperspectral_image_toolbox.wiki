@@ -1,1 +1,21 @@
-Welcome to the hyperspectral_image_toolbox wiki!
+<style>
+.markdown-body {
+    box-sizing: border-box;
+    min-width: 200px;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 45px;
+}
+.markdown-body h1, .markdown-body h2 {
+    text-align: center;
+}
+
+</style>
+
+# 算法解析
+
+本文将会简单介绍一下本项目中包括的算法相关的理论背景、基本原理、以及实现细节。目的是为了让刚入门的同学快速掌握本领域的基本知识，并对现有的算法有一个初步的了解。需要注意的是，本项目中涉及到的算法与矩阵的应用密切相关，因此本文对矩阵方面的相关知识也会尽可能地进行介绍。因此，不仅是将要进入遥感领域的同学，希望对于矩阵方面的知识有所精进的同学也可以参考本文以及本项目的代码。
+
+具体内容如下：
+
+- [目标检测算法](Target_detection.md)
